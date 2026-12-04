@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "PlasmidQC Studio"
+abstract: "Automated circular plasmid annotation, restriction-digest QC and nearest-neighbor primer design."
+authors:
+  - family-names: Sharma
+    given-names: Dhruv Akhilesh
+    orcid: "https://orcid.org/0009-0008-2445-7976"
+    email: dhruva.bioin@gmail.com
+    affiliation: Dhruva
+repository-code: "https://github.com/DhruvASharma2004/PlasmidQC-Studio"
+url: "https://dhruvasharma2004.github.io/dhruva/"
+license: MIT
+date-released: "2026-12-04"
+keywords:
+  - plasmid
+  - molecular cloning
+  - primer design
